@@ -1,8 +1,12 @@
 # ColorDNA (Subako Function + Agent)
 
+> 🏆 **Subako Hackathon Vol. 2 優勝（最優秀賞）作品**
+
 **Copy the mood. Keep the moment.**
 
 好きな写真（参考画像）から色彩的特徴（ColorDNA）を CIELAB 空間で抽出し、別の写真の構図・人物・解像度を一切変えずに色調だけを移植・自然言語で再調整できる AI カラーグレーディングエージェントです。
+
+![ColorDNA Color Profile Card](docs/color-profile-card.jpg)
 
 ## 収録ツール（Subako Function: `color-dna`）
 
