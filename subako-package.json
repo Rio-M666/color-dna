@@ -1,0 +1,5 @@
+{
+  "abi": 1,
+  "name": "color-dna",
+  "description": "Extract ColorDNA (CIELAB statistics, tonal tendencies, 5-color K-means palette) from reference photos, transfer color grading with skin protection and tonal control, evaluate color distance, render comparison sheets, export 3D .cube LUTs, and batch-process ZIP archives."
+}

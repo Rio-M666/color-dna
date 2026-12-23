@@ -1,0 +1,19 @@
+{
+  "name": "color-dna",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npx @subako-ai/function-sdk build",
+    "pack": "npx @subako-ai/function-sdk pack",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@subako-ai/function-sdk": "^0.1.3",
+    "fflate": "^0.8.2",
+    "jpeg-js": "^0.4.4",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "^7"
+  }
+}
